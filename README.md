@@ -1,8 +1,8 @@
 # Best One Line of Python
 
-[![competition](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/competition.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
-[![rank](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
-[![reward](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
+[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/briskstork49/best-one-line-python/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/briskstork49/best-one-line-python/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
 
 One line of Python that flattens arbitrarily nested JSON lists read from stdin,
 using anonymous self-applying recursion — no named function required.
