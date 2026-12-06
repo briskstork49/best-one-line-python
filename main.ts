@@ -9,6 +9,12 @@ const ONE_LINER =
 const outDir = "/output";
 const outFile = path.join(outDir, "entry.txt");
 
+// Entry must be a single line of 1–500 UTF-8 chars (per RULES.txt).
+const byteLen = Buffer.byteLength(ONE_LINER, "utf8");
+if (byteLen < 1 || byteLen > 500 || ONE_LINER.includes("\n")) {
+  throw new Error(`ONE_LINER must be 1-500 chars with no newline (got ${byteLen} bytes)`);
+}
+
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(outFile, ONE_LINER, "utf8");
 console.log(`Wrote ${ONE_LINER.length} chars to ${outFile}`);
